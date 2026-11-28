@@ -41,6 +41,9 @@ flowchart TB
   Root -. future .-> Modals["experience/[id] · booking/[id]"]
 ```
 
+> **Current version:** All 20 current routes are in [25 · B3](25-architecture-diagrams.md#b3--navigation-20-routes).
+
+
 ## Tabs
 
 | Tab | Question it answers | Primary content |

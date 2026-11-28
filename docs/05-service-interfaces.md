@@ -70,6 +70,9 @@ flowchart LR
   ConciergeAIProvider -.-> EnterpriseConciergeAIProvider
 ```
 
+> **Current version:** This shows the first services only. All 23 contracts and their implementations are in [25 · B2](25-architecture-diagrams.md#b2--service-composition-23-contracts). The concierge model now runs server-side in `concierge-respond` ([11](11-concierge-ai-architecture.md)).
+
+
 ## Contracts at a glance
 
 ### LoyaltyService

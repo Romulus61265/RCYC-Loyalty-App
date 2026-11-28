@@ -54,6 +54,9 @@ erDiagram
   recommendations ||--o{ recommendation_feedback : feedback
 ```
 
+> **Current version:** This overview predates later migrations. The current data model (54 tables, with foreign keys extracted from the migrations) is in [25 · F](25-architecture-diagrams.md#f--data-model-54-tables-from-the-migrations).
+
+
 ## Table groups
 
 | Group | Tables | Notes |

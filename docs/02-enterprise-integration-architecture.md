@@ -52,6 +52,9 @@ flowchart TB
   BUS -->|HMAC-signed webhook| EF
 ```
 
+> **Current version:** The current containers, with the Edge Functions that exist today, are in [25 · A2](25-architecture-diagrams.md#a2--containers).
+
+
 ## Key decisions
 
 | # | Decision | Rationale |

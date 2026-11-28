@@ -302,7 +302,7 @@ async function icon(name, hex, size = 256) {
       T(s, outs[i][2], { x: ox + 4.6, y: oy, w: ow - 4.8, h: oh, fontSize: 14, color: C.text2, valign: 'middle' });
       arrow(s, M + 3.12, y + 1.97, ox - 0.02, oy + oh / 2, C.accent5, 1.75);
     }
-    T(s, 'In the demo the flight feed is simulated and labelled as such. The same flow runs on a live flight-status feed.', { x: M, y: 6.25, w: W - 2 * M, h: 0.4, fontSize: 13, color: C.text2, italic: true });
+    T(s, 'In the demo the flight feed is simulated and labelled as such. On the live platform the transfer, embarkation and arrival updates are built; the personal message is the next step.', { x: M, y: 6.25, w: W - 2 * M, h: 0.4, fontSize: 13, color: C.text2, italic: true });
     s.addNotes('This is the moment that wins loyalty: the guest is in the air, and by the time they land everything has been adjusted. One event reaches four teams through the internal event bus; the guest gets a personal message, not a system alert.');
   }
 

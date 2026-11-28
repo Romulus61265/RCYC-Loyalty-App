@@ -133,6 +133,9 @@ classDiagram
   Guest "1" -- "*" Recommendation
 ```
 
+> **Current version:** The current domain model, including recovery, continuity, notifications and after the voyage, is in [25 · D](25-architecture-diagrams.md#d--domain-model).
+
+
 ## Bounded contexts
 
 | Context | Aggregates | Owner (system of record) |
