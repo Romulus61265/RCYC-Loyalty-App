@@ -37,6 +37,11 @@ module.exports = defineConfig([
     rules: { 'no-console': 'off' },
   },
   {
+    // Generators for the architecture decks and diagrams: plain Node scripts.
+    files: ['docs/**/*.js'],
+    languageOptions: { sourceType: 'commonjs', globals: { require: 'readonly', module: 'writable', process: 'readonly', __dirname: 'readonly', Buffer: 'readonly', console: 'readonly' } },
+  },
+  {
     // Fixtures are dev-only data: production adapters must never read them.
     files: ['src/services/remote/**/*.ts', 'src/services/supabase/**/*.ts', 'src/services/shared/**/*.ts', 'src/services/contracts/**/*.ts', 'src/core/**/*.ts', 'src/config/**/*.ts'],
     rules: { 'no-restricted-imports': ['error', { patterns: [{ group: ['@/data/*', '@/data', '@/services/mock/*'], message: 'Production code must not depend on development fixtures or mocks.' }] }] },
